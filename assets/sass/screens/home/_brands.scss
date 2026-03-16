@@ -1,0 +1,58 @@
+.brands{
+    padding: 80px;
+
+    &__content{
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        flex-direction: column;
+        gap: 30px;
+        text-align: center;
+
+        &__el{
+            display: flex;
+            flex-direction: column;
+            gap: 5px;
+
+            .title{
+                @include content(600, $black)
+            }
+
+            .text{
+                font-size: 20px;
+                font-weight: 400;
+                color: #475E69;
+            }
+        }
+
+        &__wrap{
+            display: flex;
+            gap: 30px;
+
+            .card{
+                padding: 20px 10px 30px 10px;
+                border-radius: 8px;
+                transition: all 0.3s ease;
+                display: flex;
+                flex-direction: column;
+                align-items: center;
+                gap: 20px;
+
+                &:hover{
+                    background-color: $white;
+                    box-shadow: 0px 8px 50px 0px #0000001A;
+                }
+                
+                &__img{
+                    width: 140px;
+                    height: 45px;
+                    object-fit: contain;
+                }
+
+                &__text{
+                    @include text(400, #475E69)
+                }
+            }
+        }
+    }
+}

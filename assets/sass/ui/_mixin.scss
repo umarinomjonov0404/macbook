@@ -1,0 +1,29 @@
+@mixin title($weight, $color){
+    font-size: 40px;
+    font-weight: $weight;
+    color: $color;
+}
+
+@mixin content($weight, $color){
+    font-size: 36px;
+    font-weight: $weight;
+    color: $color;
+}
+
+@mixin card-title($weight, $color){
+    font-size: 24px;
+    font-weight: $weight;
+    color: $color;
+}
+
+@mixin card-text($weight, $color){
+    font-size: 20px;
+    font-weight: $weight;
+    color: $color;
+}
+
+@mixin text($weight, $color){
+    font-size: 16px;
+    font-weight: $weight;
+    color: $color;
+}
